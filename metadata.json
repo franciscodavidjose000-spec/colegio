@@ -1,0 +1,6 @@
+{
+  "name": "Complexo Escolar Nzala Nsenga",
+  "description": "Website institucional oficial do Complexo Escolar Nzala Nsenga em Soyo, Província do Zaire, Angola. Ensino Pré-Escolar, Primário, Secundário, Formação Técnico-Profissional, Comunicados, Documentos e Portal Administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
